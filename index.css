@@ -1,0 +1,96 @@
+/* ====== Estilo geral ====== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #ff9a6b;
+  color: #333;
+}
+
+/* ====== Cabeçalho ====== */
+header {
+  background-color: #222;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ====== Conteúdo principal ====== */
+main {
+  padding: 2rem;
+}
+
+#produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+#status {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+/* ====== Cards de produtos ====== */
+.produto {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.produto:hover {
+  transform: scale(1.03);
+}
+
+.produto img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 0.5rem;
+}
+
+.produto h3 {
+  font-size: 1rem;
+  text-align: center;
+  margin: 0.5rem 0;
+}
+
+.produto p {
+  margin: 0.2rem 0;
+}
+
+.produto .categoria {
+  font-size: 0.85rem;
+  color: #0077cc;
+  font-weight: bold;
+}
+
+/* ====== Rodapé ====== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f2f2f2;
+  font-size: 0.9rem;
+}
